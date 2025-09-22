@@ -5648,3 +5648,54 @@ img {
 }
 
 /*# sourceMappingURL=style.css.map */
+
+
+
+
+
+
+/* Customized by me */
+
+.img-holder {
+  position: relative;      /* REQUIRED */
+  overflow: hidden;
+}
+
+/* image */
+.img-holder img {
+  width: 100%;
+  display: block;
+}
+
+/* overlay layer */
+.img-holder .overlay {
+  position: absolute;
+  inset: 0;                /* top:0; right:0; bottom:0; left:0; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  background: rgba(255,255,255,0.6);
+  color: #283a5e;
+
+  opacity: 0;              /* hidden by default */
+  transition: opacity 0.28s ease, transform 0.28s ease;
+  z-index: 20;             /* make sure it's above the image */
+  pointer-events: auto;
+}
+
+/* show overlay on hover */
+.img-holder:hover .overlay {
+  opacity: 1;
+}
+
+/* if swiper or other parent has overflow/stack problems */
+.swiper-container, .swiper-wrapper, .swiper-slide {
+  overflow: visible !important;
+}
+
+/* details text */
+.img-holder .details { z-index: 30; }
+.img-holder .details a { color: #283a5e; text-decoration: none; }
+.img-holder .details .cat { color: #fe6c35}
