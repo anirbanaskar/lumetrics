@@ -1,0 +1,25 @@
+/*---------------------------
+	Fonts
+----------------------------*/
+@import url('https://fonts.googleapis.com/css?family=Poppins:400,400i,500,600,700');
+
+// fonts
+$base-font-size: 16;
+$base-font: 'Poppins', sans-serif;
+
+
+
+// color
+$dark-gray: #2a2a2a;
+$white: #fff;
+$black: #000;
+$mid-gray: #666;
+$orange: #fe6c35;
+$blue: #283a5e;
+
+$theme-primary-color: $orange;
+$theme-secondary-color: $blue;
+$body-bg-color: $white;
+$section-bg-color: #f8f8f8;
+$text-color: $mid-gray;
+$heading-color: $theme-secondary-color;

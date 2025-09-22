@@ -1,0 +1,171 @@
+/*--------------------------------------------------------------
+	about page
+--------------------------------------------------------------*/
+/*--------------------------------------------------------------
+#3.1	about-text-section
+--------------------------------------------------------------*/
+.about-text-section {
+	padding-bottom: 100px;
+
+	@include media-query(991px) {
+		padding-bottom: 80px;
+	}
+
+	@include media-query(767px) {
+		padding-bottom: 60px;
+	}
+
+	.about-text p{
+		margin-bottom: 1.5em;
+	}
+
+	.about-text ul {
+		margin-top: 20px;
+
+		li {
+			position: relative;
+			padding-left: 20px;
+
+			&:before {
+				content: "";
+				background-color: $theme-primary-color;
+				width: 8px;
+				height: 8px;
+				position: absolute;
+				left: 0;
+				top: 6px;
+				@include transition-time(0.3s);
+				border-radius: 50%;
+			}
+		}
+
+		> li + li {
+			margin-top: 13px;
+		}
+	}
+
+	.about-img {
+		@include media-query(991px) {
+			margin-top: 70px;
+		}
+	}
+}
+
+
+/*--------------------------------------------------------------
+#3.2	team-section
+--------------------------------------------------------------*/
+.team-section {
+	padding-top: 0;
+	padding-bottom: 135px;
+
+	@include media-query(991px) {
+		padding-bottom: 115px;
+	}
+
+	@include media-query(767px) {
+		padding-bottom: 105px;
+	}
+
+	.grid {
+		margin-top: 10px;
+		box-shadow: 0px 8px 17px 3px rgba(0, 0, 0, 0.06);
+		text-align: center;
+	}
+
+	.grid .details {
+		background-color: #f8f8f8;
+		padding: 25px 15px;
+	}
+
+	.details h4 {
+		font-size: 18px;
+		font-size: calc-rem-value(18);
+		margin: 0 0 0.3em;
+
+		@include media-query(991px) {
+			font-size: 16px;
+			font-size: calc-rem-value(16);
+		}
+	}
+
+	.details h4 + span {
+		color: $theme-primary-color;
+
+		@include media-query(991px) {
+			font-size: 14px;
+			font-size: calc-rem-value(14);
+		}
+	}
+
+	.owl-theme .owl-controls {
+		margin-top: 45px;
+	}
+
+	.owl-dots {
+		height: 10px;
+	}
+
+	.owl-dots .owl-dot {
+		border: 1px solid transparent;
+		border-radius: 50%;
+		width: 18px;
+	    height: 18px;
+	    text-align: center;
+	    margin-right: 10px;
+	}
+
+	.owl-dots .owl-dot span {
+		background-color: $theme-primary-color;
+		width: 10px;
+		height: 10px;
+	    margin: 3px auto;
+	}
+
+	.owl-dots .owl-dot.active {
+		border: 1px solid $theme-primary-color;
+	}
+
+	.owl-dots .owl-dot.active span,
+	.owl-dots .owl-dot:hover span {
+		background-color: $theme-primary-color;
+	}
+}
+
+.about-pg-testimonials-section {
+	padding-bottom: 120px;
+
+	@include media-query(991px) {
+		padding-bottom: 100px;
+	}
+
+	@include media-query(767px) {
+		padding-bottom: 90px;
+	}
+}
+
+
+.services-pg-section,
+.portfolio-pg-section {
+    padding-top: 120px;
+
+    @include media-query(991px) {
+        padding-top: 100px;
+    }
+
+    @include media-query(767px) {
+        padding-top: 90px;
+    }
+}
+
+.testimonials-pg-section {
+	padding: 120px 0;
+
+    @include media-query(991px) {
+        padding: 100px 0;
+    }
+
+    @include media-query(767px) {
+        padding: 90px 0;
+    }
+}

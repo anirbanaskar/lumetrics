@@ -1,0 +1,117 @@
+/*------------------------------------------------------------------
+[Master Stylesheet]
+Theme Name:     Oule - Markating HTML5 template
+Version:        1.0.0
+-------------------------------------------------------------------*/
+
+
+/*--------------------------------------------------------------
+>>> TABLE OF CONTENTS:
+----------------------------------------------------------------
+#0.1	Theme Reset Style
+#0.2	Global Elements
+#0.3	header
+#0.4	hero-slider
+#0.5	footer
+#0.6	features-section
+#0.7	about-section
+#0.8	service-section
+#0.9	fun-fact-section
+#1.0	portfolio-section
+#1.1	testimonials-section
+#1.2	blog-section
+#1.3	cta-section
+
+
+--------------------------------------------------------------
+	home style 2
+--------------------------------------------------------------
+#2.1	about-section-s2
+#2.2	service-section-s2
+#2.3	fun-fact-section-s2
+#2.4	portfolio-section-s2
+#2.5	testimonials-section-s2
+#2.6	features-section-s2
+#2.7	pricing-section
+
+
+--------------------------------------------------------------
+	about page
+--------------------------------------------------------------
+#3.1	about-text-section
+#3.2	team-section
+
+
+--------------------------------------------------------------
+	service details page
+--------------------------------------------------------------
+#4.1	service-single-section
+
+
+--------------------------------------------------------------
+	contact page
+--------------------------------------------------------------
+#5.1	contact-pg-contact-section
+
+
+--------------------------------------------------------------
+	blog page
+--------------------------------------------------------------
+#6.1	blog-pg-section 
+
+
+--------------------------------------------------------------
+	blog single page
+--------------------------------------------------------------
+#7.1	blog-single-section
+
+
+--------------------------------------------------------------
+	404 page
+--------------------------------------------------------------
+#8.1	error-404-section
+
+
+
+----------------------------------------------------------------*/
+
+// helpers
+@import "helpers/variables";
+@import "helpers/functions";
+@import "helpers/mixins";
+
+// base
+@import "base/base";
+
+
+// components
+@import "components/section-title";
+@import "components/buttons";
+@import "components/form";
+@import "components/social-links";
+@import "components/page-title";
+@import "components/preloader";
+@import "components/service-sidebar";
+@import "components/blog-sidebar";
+@import "components/pagination";
+
+// layout
+@import "layout/header";
+@import "layout/hero-slider";
+@import "layout/footer";
+
+// components
+@import "components/sticky-header";
+
+
+// page
+@import "page/home-default";
+@import "page/home-style2";
+@import "page/about-pg";
+@import "page/service-details";
+@import "page/contact-pg";
+@import "page/blog";
+@import "page/blog-details";
+@import "page/error-404";
+
+

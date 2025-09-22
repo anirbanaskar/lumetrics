@@ -1,0 +1,92 @@
+/******************************
+	#page title
+******************************/
+.page-title {
+	@include background-style("../images/page-title.jpg", center center, cover, no-repeat, local);
+	width: 100%;
+	height: 300px;
+	text-align: center;
+	position: relative;
+
+	&:before {
+		content: "";
+		@include overlay(transparentize(#fdeae3, 0.1));
+	}
+
+	.container {
+		height: 100%;
+		display: table;
+
+		> .row {
+			vertical-align: middle;
+			display: table-cell;
+		}
+	}
+
+	h2,
+	ol {
+		color: $heading-color;
+	}
+
+	h2 {
+		font-size: 40px;
+		font-size: calc-rem-value(40);
+		margin-bottom: 0.30em;
+		text-transform: capitalize;
+
+		@include media-query(991px) {
+			font-size: 35px;
+			font-size: calc-rem-value(35);
+		}
+
+		@include media-query(767px) {
+			font-size: 30px;
+			font-size: calc-rem-value(30);
+		}
+	}
+
+	.breadcrumb {
+		background-color: transparent;
+		padding: 0;
+		margin-bottom: 0;
+
+		@include media-query(767px) {
+			text-align: center;
+		}
+	}
+
+	.breadcrumb li {
+		font-size: 16px;
+		font-size: calc-rem-value(16);
+		color: $theme-primary-color;
+		margin-right: 5px;
+		position: relative;
+
+		@include media-query(767px) {
+			font-size: 14px;
+			font-size: calc-rem-value(14);
+		}
+	}
+
+	.breadcrumb li a {
+		color: $heading-color;
+	}
+
+	.breadcrumb li a:hover {
+		color: $theme-primary-color;
+	}
+
+	.breadcrumb > li + li {
+		margin-left: 20px;
+		padding-left: 15px;
+	}
+
+	.breadcrumb > li + li:before {
+		content: "/";
+		color: $heading-color;
+		padding: 0;
+		position: absolute;
+		left: -8px;
+		top: 2px;
+	}
+}
