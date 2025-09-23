@@ -7,6 +7,10 @@ import AboutUs from '../components/AboutUs';
 import ServicesHome from '../components/ServicesHome';
 import HomeNumbers from '../components/HomeNumbers';
 import PortfolioHome from '../components/PortfolioHome';
+import Testimonials from '../components/Testimonials';
+import BlogsHome from '../components/BlogsHome';
+import { CtaHome } from '../components/CtaHome';
+import Footer from '../components/Footer';
 const Home = () => {
 return (
     <div>
@@ -17,6 +21,10 @@ return (
         <ServicesHome />
         <HomeNumbers />
         <PortfolioHome />
+        <Testimonials />
+        <BlogsHome />
+        <CtaHome />
+        <Footer />
     </div>
 )
 }

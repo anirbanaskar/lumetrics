@@ -1,0 +1,86 @@
+import React from 'react'
+
+const Footer = () => {
+  return (
+    <footer className="site-footer">
+            <div className="upper-footer">
+                <div className="container">
+                    <div className="row">
+                        <div className="col col-lg-3 col-md-3 col-sm-6">
+                            <div className="widget about-widget">
+                                <div className="logo widget-title">
+                                    <img src="assets/images/logo.png" alt="" />
+                                </div>
+                                <p>There are many variations of passages of Lorem Ipsum available</p>
+                            </div>
+                        </div>
+                        <div className="col col-lg-3 col-md-3 col-sm-6">
+                            <div className="widget link-widget">
+                                <div className="widget-title">
+                                    <h3>Our Servieses</h3>
+                                </div>
+                                <ul>
+                                    <li><a href="/">Strategy & Research</a></li>
+                                    <li><a href="/">Technical SEO Audit</a></li>
+                                    <li><a href="/">Management & Marketing</a></li>
+                                    <li><a href="/">Media Promotion</a></li>
+                                    <li><a href="/">Onsite SEO</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div className="col col-lg-3 col-md-3 col-sm-6">
+                            <div className="widget link-widget contact-widget">
+                                <div className="widget-title">
+                                    <h3>Contact</h3>
+                                </div>
+                                <ul>
+                                    <li>Address : New Delhi, India</li>
+                                    <li>Phone : +91 (742) 811 8653</li>
+                                    <li>Email : anirban@lumetrics.co</li>
+                                    <li>WhatsApp : +91 (742) 811 8653</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div className="col col-lg-3 col-md-3 col-sm-6">
+                            <div className="widget newsletter-widget">
+                                <div className="widget-title">
+                                    <h3>Newsletter</h3>
+                                </div>
+                                <p>The majority have suffered alteration in some form, by injected humour,</p>
+                                <form>
+                                    <div className="input-1">
+                                        <input type="email" className="form-control" placeholder="Email Address *" required />
+                                    </div>
+                                    <div className="submit clearfix">
+                                        <button type="submit"><i className="ti-email"></i></button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+            <div className="lower-footer">
+                <div className="container">
+                    <div className="row">
+                        <div className="separator"></div>
+                        <div className="col col-xs-12">
+                            <p className="copyright">Copyright &copy; 2025 LUMETRICS. All rights reserved.</p>
+                            <div className="social-icons">
+                                <ul>
+                                    <li><a href="/"><i className="ti-facebook"></i></a></li>
+                                    <li><a href="/"><i className="ti-twitter-alt"></i></a></li>
+                                    <li><a href="/"><i className="ti-linkedin"></i></a></li>
+                                    <li><a href="/"><i className="ti-pinterest"></i></a></li>
+                                    <li><a href="/"><i className="ti-vimeo-alt"></i></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+  )
+}
+
+export default Footer

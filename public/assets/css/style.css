@@ -355,7 +355,7 @@ img {
   color: #fe6c35;
   text-transform: capitalize;
   display: block;
-  margin-top: -0.6em;
+  margin-top: 0.6em;
 }
 
 .section-title h2, .section-title-s2 h2, .section-title-s3 h2, .section-title-s4 h2 {
@@ -3118,38 +3118,79 @@ img {
 /*--------------------------------------------------------------
 #1.1	testimonials-section
 --------------------------------------------------------------*/
+/* === CSS ADDED FOR REACT SLIDER LOGIC === */
+.testimonials-grids {
+  position: relative;
+  width: 100%;
+  min-height: 250px; /* Adjust as needed */
+}
+
+.testimonials-grids .grid {
+  /* Position all slides on top of each other */
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  
+  /* Hide slides by default */
+  opacity: 0;
+  visibility: hidden;
+  
+  /* Add a smooth transition for the fade effect */
+  transition: opacity 0.5s ease-in-out, visibility 0.5s ease-in-out;
+}
+
+.testimonials-grids .grid.active {
+  /* Show the active slide */
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Make the active pager thumbnail stand out (optional) */
+#testimonials-slider-pager > a.active img {
+  border-color: #fe6c35; /* Example active color */
+  transform: scale(1.1);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+
+/* === YOUR ORIGINAL CSS (slightly modified) === */
+.testimonials-section {
+  overflow: hidden; /* Added to prevent layout shifts from absolute positioning */
+}
+
 @media (max-width: 991px) {
-  .testimonials-section, .testimonials-section-s2 {
+  .testimonials-section {
     padding-bottom: 100px;
     padding-top: 0;
   }
 }
 
 @media (max-width: 767px) {
-  .testimonials-section, .testimonials-section-s2 {
+  .testimonials-section {
     padding-bottom: 90px;
   }
 }
 
-.testimonials-section .content-area, .testimonials-section-s2 .content-area {
+.testimonials-section .content-area {
   overflow: hidden;
   position: relative;
 }
 
-.testimonials-section .left-content, .testimonials-section-s2 .left-content {
+.testimonials-section .left-content {
   width: calc(50% + 90px);
   float: left;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .left-content, .testimonials-section-s2 .left-content {
+  .testimonials-section .left-content {
     width: 100%;
     float: none;
   }
 }
 
-.testimonials-section .right-content, .testimonials-section-s2 .right-content {
-  background: url("../images/testimonials/shape.png") right top/100% 100% no-repeat local;
+.testimonials-section .right-content {
+  background: url("../images/testimonials/shape.png") right top/100% 100% no-repeat local; /* Ensure this path is correct */
   width: calc(50% - 190px);
   height: 750px;
   float: right;
@@ -3158,59 +3199,38 @@ img {
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .right-content, .testimonials-section-s2 .right-content {
+  .testimonials-section .right-content {
     width: 100%;
     height: auto;
     float: none;
   }
 }
 
-.testimonials-section .right-content .shape, .testimonials-section-s2 .right-content .shape {
-  position: absolute;
-  right: 0;
-  top: -100px;
-  z-index: -1;
-}
-
-.testimonials-section .testimonials-content, .testimonials-section-s2 .testimonials-content {
+.testimonials-section .testimonials-content {
   width: 650px;
   margin-left: auto;
 }
 
 @media (max-width: 1199px) {
-  .testimonials-section .testimonials-content, .testimonials-section-s2 .testimonials-content {
+  .testimonials-section .testimonials-content {
     width: 565px;
   }
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .testimonials-content, .testimonials-section-s2 .testimonials-content {
+  .testimonials-section .testimonials-content {
     width: 100%;
     padding: 0 15px;
   }
 }
 
-.testimonials-section .bx-wrapper, .testimonials-section-s2 .bx-wrapper {
-  background: transparent;
-  padding: 0;
-  margin: 0;
-  -webkit-box-shadow: none;
-  box-shadow: none;
-  border: 0;
-}
-
-.testimonials-section .bx-viewport, .testimonials-section-s2 .bx-viewport {
-  overflow: visible !important;
-}
-
-.testimonials-section .testimonials-grids .grid, .testimonials-section-s2 .testimonials-grids .grid {
+.testimonials-section .testimonials-grids .grid {
   background-color: #fdf0eb;
   padding: 30px 30px 30px 0;
-  position: relative;
   border-radius: 0 300px 300px 0;
 }
 
-.testimonials-section .testimonials-grids .grid:before, .testimonials-section-s2 .testimonials-grids .grid:before {
+.testimonials-section .testimonials-grids .grid:before {
   content: "";
   background-color: #fdf0eb;
   width: 2000px;
@@ -3220,9 +3240,9 @@ img {
   top: 0;
 }
 
-.testimonials-section .testimonials-grids .grid:after, .testimonials-section-s2 .testimonials-grids .grid:after {
+.testimonials-section .testimonials-grids .grid:after {
   content: "";
-  background: url("../images/testimonials/quote.png") center center/auto no-repeat local;
+  background: url("assets/images/testimonials/quote.png") center center/auto no-repeat local; /* Ensure this path is correct */
   width: 36px;
   height: 29px;
   position: absolute;
@@ -3231,93 +3251,87 @@ img {
 }
 
 @media (max-width: 500px) {
-  .testimonials-section .testimonials-grids .grid, .testimonials-section-s2 .testimonials-grids .grid {
+  .testimonials-section .testimonials-grids .grid {
     border-radius: 0;
   }
 }
 
-.testimonials-section .grid .quote, .testimonials-section-s2 .grid .quote {
+.testimonials-section .grid .quote {
   width: calc(100% - 185px);
   float: left;
   margin-top: 10px;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .grid .quote, .testimonials-section-s2 .grid .quote {
+  .testimonials-section .grid .quote {
     width: calc(100% - 120px);
   }
 }
 
 @media (max-width: 500px) {
-  .testimonials-section .grid .quote, .testimonials-section-s2 .grid .quote {
+  .testimonials-section .grid .quote {
     width: 100%;
     float: none;
   }
 }
 
-.testimonials-section .grid .quote p, .testimonials-section-s2 .grid .quote p {
-  font-size: 18px;
+.testimonials-section .grid .quote p {
   font-size: 1.125rem;
   font-weight: 500;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .grid .quote p, .testimonials-section-s2 .grid .quote p {
-    font-size: 16px;
+  .testimonials-section .grid .quote p {
     font-size: 1rem;
   }
 }
 
-.testimonials-section .grid .client-pic, .testimonials-section-s2 .grid .client-pic {
+.testimonials-section .grid .client-pic {
   width: 185px;
   float: right;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .grid .client-pic, .testimonials-section-s2 .grid .client-pic {
+  .testimonials-section .grid .client-pic {
     width: 120px;
   }
 }
 
 @media (max-width: 500px) {
-  .testimonials-section .grid .client-pic, .testimonials-section-s2 .grid .client-pic {
+  .testimonials-section .grid .client-pic {
     width: 100px;
     float: none;
     margin-top: 30px;
   }
 }
 
-.testimonials-section .grid .client-pic img, .testimonials-section-s2 .grid .client-pic img {
+.testimonials-section .grid .client-pic img {
   border-radius: 50%;
 }
 
-.testimonials-section .grid .info h5, .testimonials-section-s2 .grid .info h5 {
-  font-size: 20px;
+.testimonials-section .grid .info h5 {
   font-size: 1.25rem;
   margin: 1em 0 0.3em;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .grid .info h5, .testimonials-section-s2 .grid .info h5 {
-    font-size: 16px;
+  .testimonials-section .grid .info h5 {
     font-size: 1rem;
   }
 }
 
-.testimonials-section .grid .info h5 + span, .testimonials-section-s2 .grid .info h5 + span {
-  font-size: 14px;
+.testimonials-section .grid .info h5 + span {
   font-size: 0.875rem;
   color: #fe6c35;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section .grid .info h5 + span, .testimonials-section-s2 .grid .info h5 + span {
-    font-size: 13px;
+  .testimonials-section .grid .info h5 + span {
     font-size: 0.8125rem;
   }
 }
 
-.testimonials-section #testimonials-slider-pager, .testimonials-section-s2 #testimonials-slider-pager {
+#testimonials-slider-pager {
   max-width: 450px;
   height: 480px;
   margin-top: 180px;
@@ -3325,7 +3339,7 @@ img {
 }
 
 @media (max-width: 991px) {
-  .testimonials-section #testimonials-slider-pager, .testimonials-section-s2 #testimonials-slider-pager {
+  #testimonials-slider-pager {
     width: 300px;
     margin-top: 80px;
     margin-left: auto;
@@ -3334,115 +3348,52 @@ img {
   }
 }
 
-.testimonials-section #testimonials-slider-pager > a, .testimonials-section-s2 #testimonials-slider-pager > a {
+#testimonials-slider-pager > a {
   position: absolute;
 }
 
 @media (max-width: 991px) {
-  .testimonials-section #testimonials-slider-pager > a, .testimonials-section-s2 #testimonials-slider-pager > a {
+  #testimonials-slider-pager > a {
     position: static;
     display: inline-block;
     float: left;
   }
 }
 
-.testimonials-section #testimonials-slider-pager > a img, .testimonials-section-s2 #testimonials-slider-pager > a img {
+#testimonials-slider-pager > a img {
   max-width: 125px;
   border: 6px solid #fff;
   border-radius: 50%;
-  -webkit-box-shadow: 0px 5px 9px 1px rgba(0, 0, 0, 0.06);
   box-shadow: 0px 5px 9px 1px rgba(0, 0, 0, 0.06);
 }
 
 @media (max-width: 991px) {
-  .testimonials-section #testimonials-slider-pager > a img, .testimonials-section-s2 #testimonials-slider-pager > a img {
+  #testimonials-slider-pager > a img {
     max-width: 90px !important;
   }
 }
 
-.testimonials-section #testimonials-slider-pager > a:first-child, .testimonials-section-s2 #testimonials-slider-pager > a:first-child {
-  top: 150px;
-  left: 15px;
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(2), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(2) {
-  left: 150px;
-  top: 20px;
-}
+#testimonials-slider-pager > a:first-child { top: 150px; left: 15px; }
+#testimonials-slider-pager > a:nth-child(2) { left: 150px; top: 20px; }
+#testimonials-slider-pager > a:nth-child(3) { left: 400px; top: 100px; }
+#testimonials-slider-pager > a:nth-child(4) { left: 240px; top: 220px; }
+#testimonials-slider-pager > a:nth-child(5) { left: 120px; top: 350px; }
+#testimonials-slider-pager > a:nth-child(6) { left: 320px; top: 380px; }
 
 @media (max-width: 1199px) {
-  .testimonials-section #testimonials-slider-pager > a:nth-child(2), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(2) {
-    left: 80px;
-  }
+  #testimonials-slider-pager > a:nth-child(2) { left: 80px; }
+  #testimonials-slider-pager > a:nth-child(3) { left: 200px; }
+  #testimonials-slider-pager > a:nth-child(4) { left: 150px; }
+  #testimonials-slider-pager > a:nth-child(5) { left: 50px; }
+  #testimonials-slider-pager > a:nth-child(6) { left: 180px; }
 }
 
-.testimonials-section #testimonials-slider-pager > a:nth-child(2) img, .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(2) img {
-  max-width: 100px;
-}
+#testimonials-slider-pager > a:nth-child(2) img { max-width: 100px; }
+#testimonials-slider-pager > a:nth-child(3) img { max-width: 80px; }
+#testimonials-slider-pager > a:nth-child(4) img { max-width: 100px; }
+#testimonials-slider-pager > a:nth-child(5) img { max-width: 100px; }
+#testimonials-slider-pager > a:nth-child(6) img { max-width: 80px; }
 
-.testimonials-section #testimonials-slider-pager > a:nth-child(3), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(3) {
-  left: 400px;
-  top: 100px;
-}
-
-@media (max-width: 1199px) {
-  .testimonials-section #testimonials-slider-pager > a:nth-child(3), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(3) {
-    left: 200px;
-  }
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(3) img, .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(3) img {
-  max-width: 80px;
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(4), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(4) {
-  left: 240px;
-  top: 220px;
-}
-
-@media (max-width: 1199px) {
-  .testimonials-section #testimonials-slider-pager > a:nth-child(4), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(4) {
-    left: 150px;
-  }
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(4) img, .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(4) img {
-  max-width: 100px;
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(5), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(5) {
-  left: 120px;
-  top: 350px;
-}
-
-@media (max-width: 1199px) {
-  .testimonials-section #testimonials-slider-pager > a:nth-child(5), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(5) {
-    left: 50px;
-  }
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(5) img, .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(5) img {
-  max-width: 100px;
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(6), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(6) {
-  left: 320px;
-  top: 380px;
-}
-
-@media (max-width: 1199px) {
-  .testimonials-section #testimonials-slider-pager > a:nth-child(6), .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(6) {
-    left: 180px;
-  }
-}
-
-.testimonials-section #testimonials-slider-pager > a:nth-child(6) img, .testimonials-section-s2 #testimonials-slider-pager > a:nth-child(6) img {
-  max-width: 80px;
-}
-
-.testimonials-section-s3 {
-  padding-top: 130px;
-}
 
 /*--------------------------------------------------------------
 #1.2	blog-section
