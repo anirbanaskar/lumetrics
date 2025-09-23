@@ -11,7 +11,7 @@ const Footer = () => {
                                 <div className="logo widget-title">
                                     <img src="assets/images/logo.png" alt="" />
                                 </div>
-                                <p>There are many variations of passages of Lorem Ipsum available</p>
+                                <p>Lumetrics is a growth-focused marketing and technology company that specializes in optimizing the entire sales and marketing funnel.</p>
                             </div>
                         </div>
                         <div className="col col-lg-3 col-md-3 col-sm-6">
@@ -20,11 +20,11 @@ const Footer = () => {
                                     <h3>Our Servieses</h3>
                                 </div>
                                 <ul>
-                                    <li><a href="/">Strategy & Research</a></li>
-                                    <li><a href="/">Technical SEO Audit</a></li>
-                                    <li><a href="/">Management & Marketing</a></li>
-                                    <li><a href="/">Media Promotion</a></li>
-                                    <li><a href="/">Onsite SEO</a></li>
+                                    <li><a href="/paid-marketing">Paid Marketing</a></li>
+                                    <li><a href="/web-app-development">Development Services</a></li>
+                                    <li><a href="/ai-automation">AI Automations</a></li>
+                                    <li><a href="/funnel-management">Funnel Optimization</a></li>
+                                    <li><a href="/dashboard-reporting">Reports and Analytics</a></li>
                                 </ul>
                             </div>
                         </div>
