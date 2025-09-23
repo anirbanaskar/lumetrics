@@ -14,8 +14,8 @@ const Featured = () => {
                                         <i className="fi flaticon-bar-chart"></i>
                                     </div>
                                 </div>
-                                <h3>Market Analysis</h3>
-                                <p>It is a long established fact that a reader will be distracted by the readable content</p>
+                                <h3>Growth Marketing</h3>
+                                <p>Data-driven campaigns across Google & Meta that maximize ROI, enhance visibility, and deliver consistent growth through performance marketing, SEO, and paid media.</p>
                                 <a href="/" className="more">See More</a>
                             </div>
                             <div className="grid">
@@ -24,8 +24,8 @@ const Featured = () => {
                                         <i className="fi flaticon-research"></i>
                                     </div>
                                 </div>
-                                <h3>SEO Consultancy</h3>
-                                <p>It is a long established fact that a reader will be distracted by the readable content</p>
+                                <h3>AI Tech Systems</h3>
+                                <p>End-to-end technology solutions including CRM setup, AI-driven automation, landing pages, and custom integrations that streamline operations and scale business outcomes.</p>
                                 <a href="/" className="more">See More</a>
                             </div>
                             <div className="grid">
@@ -34,8 +34,8 @@ const Featured = () => {
                                         <i className="fi flaticon-keyword"></i>
                                     </div>
                                 </div>
-                                <h3>Keyword Research</h3>
-                                <p>It is a long established fact that a reader will be distracted by the readable content</p>
+                                <h3>Funnel Intelligence</h3>
+                                <p>Advanced funnel optimization services that track customer journeys, identify drop-offs, and improve conversions using AI insights, remarketing, and lookalike audiences.</p>
                                 <a href="/" className="more">See More</a>
                             </div>
                         </div>

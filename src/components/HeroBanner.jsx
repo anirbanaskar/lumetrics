@@ -8,7 +8,7 @@ const HeroBanner = () => {
                 <div className="row">
                     <div className="col col-md-6 col-sm-7">
                         <div className="slide-title">
-                            <h2>Grow Your Business ROI by 2x With <span>LUMETRICS</span>.</h2>
+                            <h2>Grow Your Business ROI by 2x With <span>LU</span>M<span>ETRICS</span>.</h2>
                         </div>
                         <div className="slide-subtitle">
                             <p>AI-powered marketing and sales automation that delivers measurable ROI through data-driven performance strategies.</p>

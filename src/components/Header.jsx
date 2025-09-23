@@ -1,7 +1,6 @@
 import React from 'react';
 const Header = () => {
 return (
-    <div>
         <header id="header" className="site-header header-style-1">
             <nav className="navigation navbar navbar-default">
                 <div className="container">
@@ -27,9 +26,9 @@ return (
                             <li className="menu-item-has-children">
                                 <a href="/services">Services</a>
                                 <ul className="sub-menu">
-                                    <li><a href="/performance-marketing">Performance Marketing</a></li>
+                                    <li><a href="/growth-marketing">Growth Marketing</a></li>
+                                    <li><a href="/ai-tech-solutions">AI Tech Solutions</a></li>
                                     <li><a href="/funnel-optimization">Funnel Optimization</a></li>
-                                    <li><a href="/ecommerce-marketing">Ecommerce Marketing</a></li>
                                 </ul>
                             </li>
                             <li className="menu-item-has-children">
@@ -47,8 +46,6 @@ return (
                 </div>
             </nav>
         </header>
-        
-    </div>
 )
 }
 export default Header

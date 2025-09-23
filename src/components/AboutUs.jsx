@@ -12,11 +12,11 @@ const AboutUs = () => {
                     <div className="about-content">
                         <div className="section-title">
                             <span>About us</span>
-                            <h2>Great Digital Agency For Your Business Solution</h2>
+                            <h2>Driving Growth Through Data, Technology, and AI</h2>
                         </div>
                         <div className="details">
-                            <p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here English.</p>
-                            <a href="/" className="theme-btn">Learn more</a>
+                            <p>At Lumetrics, we help brands transform marketing into measurable growth engines. With 10+ years of experience, we integrate performance marketing, smart technology solutions, and AI-powered funnel optimization to deliver scalable outcomes, reduced acquisition costs, and stronger customer relationships.</p>
+                            <a href="/about-us" className="theme-btn">Learn more</a>
                         </div>
                     </div>
                 </div>
