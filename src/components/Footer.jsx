@@ -11,7 +11,7 @@ const Footer = () => {
                                 <div className="logo widget-title">
                                     <img src="assets/images/logo.png" alt="" />
                                 </div>
-                                <p>Lumetrics is a growth-focused marketing and technology company that specializes in optimizing the entire sales and marketing funnel.</p>
+                                <p>Lumetrics is a growth focused marketing and technology company that specializes in optimizing the entire sales and marketing funnel.</p>
                             </div>
                         </div>
                         <div className="col col-lg-3 col-md-3 col-sm-6">
@@ -35,9 +35,9 @@ const Footer = () => {
                                 </div>
                                 <ul>
                                     <li>Address : New Delhi, India</li>
-                                    <li>Phone : +91 (742) 811 8653</li>
-                                    <li>Email : anirban@lumetrics.co</li>
-                                    <li>WhatsApp : +91 (742) 811 8653</li>
+                                    <li><a href="tel:+917428118653">Phone : +91 (742) 811 8653</a></li>
+                                    <li><a href="mailto:anirban@lumetrics.co">Email : anirban@lumetrics.co</a></li>
+                                    <li><a href="https://wa.me/917428118653?text=Hi%2C%20I'm%20interested%20in%20your%20services">WhatsApp : +91 (742) 811 8653</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -46,7 +46,7 @@ const Footer = () => {
                                 <div className="widget-title">
                                     <h3>Newsletter</h3>
                                 </div>
-                                <p>The majority have suffered alteration in some form, by injected humour,</p>
+                                <p>Stay ahead with expert marketing updates delivered to your inbox.</p>
                                 <form>
                                     <div className="input-1">
                                         <input type="email" className="form-control" placeholder="Email Address *" required />
