@@ -8,13 +8,13 @@ const HeroBanner = () => {
                 <div className="row">
                     <div className="col col-md-6 col-sm-7">
                         <div className="slide-title">
-                            <h2>Grow Your Business With <span>O</span>ULE<span>.</span></h2>
+                            <h2>Grow Your Business ROI by 2x With <span>LUMETRICS</span>.</h2>
                         </div>
                         <div className="slide-subtitle">
-                            <p>Lorem ipsum, or lipsum as it is sometimes known, is dummy text used in laying out print, graphic or web designs.</p>
+                            <p>AI-powered marketing and sales automation that delivers measurable ROI through data-driven performance strategies.</p>
                         </div>
                         <div className="btns">
-                            <a href="/contact-us" className="theme-btn-s2">Learn More</a>
+                            <a href="https://calendly.com/anirban-lumetrics/30min" className="theme-btn-s2" target="_blank" rel="noreferrer">Book a Strategy Call</a>
                         </div>
                     </div>
                     <div className="hero-image">
